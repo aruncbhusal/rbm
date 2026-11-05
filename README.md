@@ -45,7 +45,7 @@ rbm_project/
 Clone the repository and install dependencies:
 
 ```bash
-git clone https://github.com/<your-username>/restricted-boltzmann-classifier.git
+git clone https://github.com/aruncbhusal/rbm.git
 cd restricted-boltzmann-classifier
 pip install -r requirements.txt
 ```
@@ -97,13 +97,13 @@ To improve results, consider:
 -   Implementing **Persistent Contrastive Divergence (PCD)**
 -   Adding **checkpointing** or **momentum** terms
 
-To visualize learned weights, import your trained RBM and call:
+(Possible extension:) To visualize learned weights, import your trained RBM and call:
 
 ```
 rbm.visualize_weights()
 ```
 
-(if you implement it yourself — not included by default)
+
 
 ---
 
